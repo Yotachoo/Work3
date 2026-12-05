@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+/* ===== 作业要求：.page 样式（仅背景色可改，其余保持原样） ===== */
+.page {
+  display: inline-block;
+  background-color: #FFE6EE;
+  box-shadow: 0 0 30px rgba(80, 58, 35, 0.25);
+  text-align: left;
+  max-width: 720px;
+}
+
+/* ===== 要求③ 并集选择器 ===== */
+h1, h2, h3, h4, h5, h6 {
+  color: #7a2b4a;
+  font-family: "Microsoft YaHei", "SimSun", serif;
+  margin: 0 0 12px 0;
+}
+
+/* ===== 要求④ ID 选择器：重要提示强调 ===== */
+p#intro {
+  font-size: 20px;
+  font-weight: bold;
+  color: #a3195b;
+}
+
+/* ===== 要求⑥ 伪元素 ===== */
+p::first-letter {
+  font-size: 1.7em;
+  font-weight: bold;
+  color: #c2185b;
+}
+div::first-line {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* ===== 要求② 链接伪类 ===== */
+a:link {
+  color: #0b4f9c;
+  text-decoration: underline;
+}
+a:visited {
+  color: #6a1b9a;
+}
+a:hover {
+  color: #d35400;
+  text-decoration: none;
+}
+a:active {
+  color: #c0392b;
+}
+
+/* ===== 要求⑤ 带类名的链接 ===== */
+a.red {
+  color: #b00020;
+  font-weight: bold;
+}
+a.blue {
+  color: #004b9b;
+  font-weight: bold;
+}
+
+/* ===== 要求① 后代选择器：div 里的 table 里的链接 ===== */
+div table a {
+  background-color: #ffe3ec;
+  padding: 1px 5px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+/* ===== 页面内布局（自定义，不影响 .page） ===== */
+body {
+  background-color: #fdf0f4;
+  text-align: center;
+  margin: 0;
+  padding: 24px 0;
+  font-family: "Microsoft YaHei", "SimSun", serif;
+}
+.section {
+  background-color: rgba(255, 255, 255, 0.62);
+  margin: 14px;
+  padding: 16px 20px;
+  border-radius: 10px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: rgba(255, 255, 255, 0.82);
+}
+th, td {
+  border: 1px solid #b56b86;
+  padding: 8px 10px;
+  text-align: center;
+}
+th {
+  background-color: #ffd6e4;
+  color: #7a2b4a;
+}
+.notice {
+  background-color: rgba(255, 255, 255, 0.85);
+  border-left: 6px solid #c2185b;
+  margin: 14px;
+  padding: 14px 20px;
+  border-radius: 8px;
+}
+.links a {
+  margin-right: 24px;
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ① 顶部标题区 -->
+  <div class="section">
+    <h1>轻音乐阅读夜 · Soft Music Reading</h1>
+  </div>
+
+  <!-- ② 活动介绍区 -->
+  <div class="section">
+    <h2 id="intro">活动介绍</h2>
+    <p>当轻音乐缓缓流淌，书本也仿佛放慢了呼吸。轻音乐阅读夜想为你留一段柔软的时光，让旋律托着文字，陪你安静地翻过每一页。</p>
+    <p>我们不赶时间，也不设进度。你可以戴上耳机，选一首喜欢的曲子，在樱花粉的灯光下读到心里安静为止。读到触动的地方，就轻声和大家分享一句吧。</p>
+    <p id="intro">重要提示：轻音乐阅读夜每周五 19:30 在三楼音乐阅览室举行，请自带耳机，音量调至能听见耳语的大小就好。</p>
+  </div>
+
+  <!-- ③ 活动报名信息表格区 -->
+  <div class="section">
+    <h3>本月轻音乐阅读报名</h3>
+    <table>
+      <tr>
+        <th>姓名</th>
+        <th>班级</th>
+        <th>阅读曲单</th>
+        <th>阅读状态</th>
+      </tr>
+      <tr>
+        <td>沈知夏</td>
+        <td>高一(2)班</td>
+        <td>《月光奏鸣曲》</td>
+        <td>专注中</td>
+      </tr>
+      <tr>
+        <td>陆时安</td>
+        <td>高二(4)班</td>
+        <td>《雨的印记》</td>
+        <td>松弛中</td>
+      </tr>
+      <tr>
+        <td>Nina</td>
+        <td>高一(6)班</td>
+        <td>《River Flows in You》</td>
+        <td>聆听中 · <a href="job3.html">咨询</a></td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- ④ 页面链接区 -->
+  <div class="section">
+    <div class="links">
+      <a class="red" href="job3.html">查看往期活动照片</a>
+      <a class="blue" href="job3.html">在线咨询活动详情</a>
+    </div>
+  </div>
+
+  <!-- ⑤ 底部公告区 -->
+  <div class="notice">
+    <p>公告：本周五晚的曲单以钢琴与海浪声为主，欢迎你来坐一会儿。<br>若想留到散场，记得加一件薄外套。</p>
+    <p>公告：社团正在悄悄招募「轻声领读人」。<br>不着急，有兴趣的同学可以慢慢咨询。</p>
+    <p>公告：雨天活动改至二楼静音阅览室。<br>请留意群里的通知，路上小心。</p>
+  </div>
+
+</div>
+</body>
+</html>
